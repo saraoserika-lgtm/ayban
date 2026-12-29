@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student Portal Demo</title>
+<link rel="stylesheet" href="style.css">
+<header><span class="logo">Student Portal <small>class demo</small></span><nav id="nav" hidden></nav></header>
+<main>
+<form class="card" id="login">
+  <h2>Welcome</h2>
+  <p id="msg">Demo: 2026-0001 / student123. Don't use a real password.</p>
+  <input id="name" placeholder="Full name (new accounts only)">
+  <input id="id" placeholder="Student number" required>
+  <input id="pw" type="password" placeholder="Password" required>
+  <button value="login">Log in</button>
+  <button class="alt" value="register">Create account</button>
+</form>
+<div id="page"></div>
+</main>
+<script src="app.js"></script>
